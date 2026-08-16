@@ -1,0 +1,459 @@
+{
+    "settings": {
+        "adminPassword": "oynur2026",
+        "brandName": "OYNUR BOUW",
+        "brandSuffix": "B.V.",
+        "logo": "/logo.png",
+        "phone": "+31 6 12 34 56 78",
+        "whatsapp": "+31612345678",
+        "email": "info@oynurbouw.nl",
+        "street": "Industrieweg 12",
+        "postcode": "1043 AC",
+        "city": "Amsterdam",
+        "country": "Nederland",
+        "kvk": "89123456",
+        "btw": "NL864512345B01",
+        "iban": "NL91 ABNA 0417 1643 00",
+        "instagram": "https://instagram.com/oynurbouw",
+        "facebook": "https://facebook.com/oynurbouw",
+        "linkedin": "https://linkedin.com/company/oynurbouw",
+        "youtube": "",
+        "currency": "€",
+        "vatRate": 21,
+        "heroVideo": "/media/hero.mp4",
+        "heroPoster": "/media/hero-poster.jpg",
+        "openingHours": "Ma – Vr: 08:00 – 18:00 · Za: 09:00 – 14:00",
+        "hero": {
+            "nl": {
+                "kicker": "Bouwbedrijf in Nederland",
+                "title": "OYNUR BOUW",
+                "subtitle": "Vakmanschap in bouw, renovatie en verbouwing — van fundering tot dak, met garantie en een vaste prijs vooraf.",
+                "cta1": "Gratis offerte",
+                "cta2": "Bekijk ons werk"
+            },
+            "en": {
+                "kicker": "Construction company in the Netherlands",
+                "title": "OYNUR BOUW",
+                "subtitle": "Craftsmanship in construction, renovation and remodelling — from foundation to roof, with warranty and a fixed price upfront.",
+                "cta1": "Free quote",
+                "cta2": "View our work"
+            }
+        },
+        "about": {
+            "image": "/uploads/team-transit.jpg",
+            "nl": {
+                "title": "Uw bouwpartner met Nederlandse kwaliteitsnormen",
+                "text": "OYNUR BOUW B.V. is een gecertificeerd bouwbedrijf dat door heel Nederland werkt. Ons vaste team van vakmensen levert projecten op volgens de geldende Bouwbesluit-eisen, met heldere communicatie, een vaste planning en een schriftelijke garantie op al het uitgevoerde werk."
+            },
+            "en": {
+                "title": "Your building partner with Dutch quality standards",
+                "text": "OYNUR BOUW B.V. is a certified construction company operating throughout the Netherlands. Our in-house team of craftsmen delivers projects in line with Dutch building regulations, with clear communication, a fixed schedule and a written warranty on all work carried out."
+            }
+        },
+        "stats": [
+            { "value": "250+", "nl": "Afgeronde projecten", "en": "Completed projects" },
+            { "value": "12", "nl": "Jaar ervaring", "en": "Years of experience" },
+            { "value": "10", "nl": "Jaar garantie", "en": "Years warranty" },
+            { "value": "4.9", "nl": "Gemiddelde score", "en": "Average rating" }
+        ]
+    },
+    "services": [
+        {
+            "id": "srv1",
+            "slug": "verbouwing",
+            "image": "/uploads/service-qurilish.jpg",
+            "icon": "Hammer",
+            "order": 0,
+            "priceFrom": 450,
+            "unit": "m²",
+            "rate": 450,
+            "gallery": ["/uploads/work-fasad.jpg", "/uploads/work-jarayon.jpg", "/uploads/work-interyer.jpg"],
+            "nl": {
+                "title": "Verbouwing & Aanbouw",
+                "short": "Complete verbouwingen, uitbouw en constructieve aanpassingen.",
+                "description": "Van het doorbreken van een draagmuur tot een volledige aanbouw met fundering, ruwbouw en afwerking. Wij verzorgen de constructieberekening, de vergunningaanvraag en de volledige uitvoering. Alles conform Bouwbesluit 2012 en met een schriftelijke garantie van 10 jaar op constructiewerk.",
+                "features": [
+                    "Constructieberekening en vergunningaanvraag",
+                    "Draagmuur doorbraak met stalen ligger",
+                    "Aanbouw en dakopbouw sleutelklaar",
+                    "Vaste prijs en vaste opleverdatum"
+                ]
+            },
+            "en": {
+                "title": "Remodelling & Extensions",
+                "short": "Complete remodelling, extensions and structural alterations.",
+                "description": "From breaking through a load-bearing wall to a full extension including foundation, shell and finishing. We handle the structural calculation, the permit application and the complete execution. All in line with Dutch building regulations, with a 10-year written warranty on structural work.",
+                "features": [
+                    "Structural calculation and permit application",
+                    "Load-bearing wall openings with steel beam",
+                    "Turnkey extensions and roof additions",
+                    "Fixed price and fixed delivery date"
+                ]
+            }
+        },
+        {
+            "id": "srv2",
+            "slug": "renovatie",
+            "image": "/uploads/service-tamirlash.jpg",
+            "icon": "PaintRoller",
+            "order": 1,
+            "priceFrom": 320,
+            "unit": "m²",
+            "rate": 320,
+            "gallery": ["/uploads/work-interyer.jpg", "/uploads/work-mehmonxona.jpg", "/uploads/work-oshxona.jpg"],
+            "nl": {
+                "title": "Totaalrenovatie",
+                "short": "Woningen en appartementen compleet gerenoveerd en opgeleverd.",
+                "description": "Wij renoveren uw woning van A tot Z: slopen, nieuwe indeling, leidingwerk, isolatie, stucwerk, vloeren en schilderwerk. Eén aanspreekpunt, één planning en één factuur. Ideaal voor beleggers, verhuurders en particulieren die sleutelklaar willen opleveren.",
+                "features": [
+                    "Sloop, indeling en volledige afbouw",
+                    "Nieuwe elektra- en waterleidingen",
+                    "Vloer-, wand- en plafondafwerking",
+                    "Eén aanspreekpunt voor het hele project"
+                ]
+            },
+            "en": {
+                "title": "Full Renovation",
+                "short": "Houses and apartments fully renovated and delivered turnkey.",
+                "description": "We renovate your property from A to Z: demolition, new layout, piping, insulation, plastering, flooring and painting. One point of contact, one schedule and one invoice. Ideal for investors, landlords and homeowners who want a turnkey delivery.",
+                "features": [
+                    "Demolition, layout and full finishing",
+                    "New electrical and water installations",
+                    "Floor, wall and ceiling finishing",
+                    "Single point of contact for the whole project"
+                ]
+            }
+        },
+        {
+            "id": "srv3",
+            "slug": "dakwerken",
+            "image": "/uploads/service-tom.jpg",
+            "icon": "Home",
+            "order": 2,
+            "priceFrom": 95,
+            "unit": "m²",
+            "rate": 95,
+            "gallery": ["/uploads/work-tom.jpg", "/uploads/work-fasad2.jpg"],
+            "nl": {
+                "title": "Dakwerken & Isolatie",
+                "short": "Nieuwe daken, dakisolatie, dakkapellen en reparaties.",
+                "description": "Hellende daken, platte daken (EPDM en bitumen), dakkapellen en dakisolatie met Rc-waarde tot 6,0 m²K/W. Wij werken met gecertificeerde materialen en leveren een garantiecertificaat. Ook geschikt voor subsidieaanvraag ISDE bij na-isolatie.",
+                "features": [
+                    "EPDM en bitumen platte daken",
+                    "Dakpannen vervangen en herleggen",
+                    "Dakisolatie tot Rc 6,0 (ISDE-subsidie mogelijk)",
+                    "Dakkapel op maat, binnen 1 dag geplaatst"
+                ]
+            },
+            "en": {
+                "title": "Roofing & Insulation",
+                "short": "New roofs, roof insulation, dormers and repairs.",
+                "description": "Pitched roofs, flat roofs (EPDM and bitumen), dormers and roof insulation with Rc values up to 6.0 m²K/W. We work with certified materials and provide a warranty certificate. Also eligible for the Dutch ISDE insulation subsidy.",
+                "features": [
+                    "EPDM and bitumen flat roofs",
+                    "Roof tile replacement and relaying",
+                    "Roof insulation up to Rc 6.0 (ISDE subsidy possible)",
+                    "Custom dormer, installed within one day"
+                ]
+            }
+        },
+        {
+            "id": "srv4",
+            "slug": "badkamer",
+            "image": "/uploads/service-kafel.jpg",
+            "icon": "Bath",
+            "order": 3,
+            "priceFrom": 6500,
+            "unit": "project",
+            "rate": 6500,
+            "gallery": ["/uploads/work-hammom.jpg", "/uploads/work-hammom2.jpg"],
+            "nl": {
+                "title": "Badkamer & Toilet",
+                "short": "Complete badkamerrenovatie inclusief tegelwerk en sanitair.",
+                "description": "Van ontwerp tot oplevering: sloop, leidingwerk, waterdichte afwerking (Kiwa-norm), tegelwerk, sanitair, ventilatie en vloerverwarming. Gemiddelde doorlooptijd 10 tot 14 werkdagen voor een complete badkamer.",
+                "features": [
+                    "Waterdichte afwerking volgens Kiwa-norm",
+                    "Tegelwerk wand en vloer, strak uitgelijnd",
+                    "Sanitair, inloopdouche en vloerverwarming",
+                    "Oplevering in 10–14 werkdagen"
+                ]
+            },
+            "en": {
+                "title": "Bathroom & Toilet",
+                "short": "Complete bathroom renovation including tiling and sanitary ware.",
+                "description": "From design to delivery: demolition, piping, waterproofing (Kiwa standard), tiling, sanitary ware, ventilation and underfloor heating. Average lead time of 10 to 14 working days for a complete bathroom.",
+                "features": [
+                    "Waterproofing according to Kiwa standard",
+                    "Precisely aligned wall and floor tiling",
+                    "Sanitary ware, walk-in shower and underfloor heating",
+                    "Delivery within 10–14 working days"
+                ]
+            }
+        },
+        {
+            "id": "srv5",
+            "slug": "stucwerk",
+            "image": "/uploads/service-boyoq.jpg",
+            "icon": "Brush",
+            "order": 4,
+            "priceFrom": 28,
+            "unit": "m²",
+            "rate": 28,
+            "gallery": ["/uploads/work-interyer.jpg", "/uploads/work-mehmonxona.jpg"],
+            "nl": {
+                "title": "Stuc- & Schilderwerk",
+                "short": "Strak stucwerk, spachtelputz en professioneel schilderwerk.",
+                "description": "Wanden en plafonds strak gestuukt (glad pleisterwerk), spachtelputz, sierpleister en binnen- en buitenschilderwerk. Wij gebruiken uitsluitend A-merk verf met een lange dekkingsgarantie en werken volledig stofarm met afzuiging.",
+                "features": [
+                    "Glad pleisterwerk wanden en plafonds",
+                    "Spachtelputz en sierpleister",
+                    "Binnen- en buitenschilderwerk (A-merk verf)",
+                    "Stofarm werken met professionele afzuiging"
+                ]
+            },
+            "en": {
+                "title": "Plastering & Painting",
+                "short": "Smooth plastering, decorative render and professional painting.",
+                "description": "Smoothly plastered walls and ceilings, decorative render and interior and exterior painting. We use only premium-brand paint with long coverage warranty and work dust-free with professional extraction.",
+                "features": [
+                    "Smooth plaster on walls and ceilings",
+                    "Decorative render and textured finishes",
+                    "Interior and exterior painting (premium paint)",
+                    "Dust-free working with professional extraction"
+                ]
+            }
+        },
+        {
+            "id": "srv6",
+            "slug": "elektra",
+            "image": "/uploads/service-elektr.jpg",
+            "icon": "Zap",
+            "order": 5,
+            "priceFrom": 65,
+            "unit": "uur",
+            "rate": 65,
+            "gallery": ["/uploads/work-jarayon.jpg", "/uploads/work-oshxona.jpg"],
+            "nl": {
+                "title": "Elektra & Installatie",
+                "short": "Groepenkasten, bedrading en installaties volgens NEN 1010.",
+                "description": "Complete elektrische installaties volgens NEN 1010: groepenkast vervangen, nieuwe bedrading, aardlekautomaten, verlichting, laadpalen en data-bekabeling. Na oplevering ontvangt u een installatierapport en inspectiecertificaat.",
+                "features": [
+                    "Installaties volgens NEN 1010",
+                    "Groepenkast vervangen en uitbreiden",
+                    "Laadpaal en zonnepaneel-aansluiting",
+                    "Installatierapport en inspectiecertificaat"
+                ]
+            },
+            "en": {
+                "title": "Electrical & Installation",
+                "short": "Fuse boxes, wiring and installations per NEN 1010.",
+                "description": "Complete electrical installations according to the Dutch NEN 1010 standard: fuse box replacement, new wiring, residual current devices, lighting, EV chargers and data cabling. On completion you receive an installation report and inspection certificate.",
+                "features": [
+                    "Installations according to NEN 1010",
+                    "Fuse box replacement and expansion",
+                    "EV charger and solar panel connection",
+                    "Installation report and inspection certificate"
+                ]
+            }
+        }
+    ],
+    "works": [
+        {
+            "id": "w1",
+            "image": "/uploads/work-mehmonxona.jpg",
+            "serviceSlug": "renovatie",
+            "city": "Amsterdam",
+            "year": "2025",
+            "size": "128 m²",
+            "featured": true,
+            "order": 0,
+            "nl": { "title": "Woonkamer transformatie", "description": "Complete renovatie van een jaren-30 woonkamer met nieuwe visgraatvloer, stucwerk en indirecte verlichting." },
+            "en": { "title": "Living room transformation", "description": "Complete renovation of a 1930s living room with new herringbone flooring, plastering and indirect lighting." }
+        },
+        {
+            "id": "w2",
+            "image": "/uploads/work-oshxona.jpg",
+            "serviceSlug": "renovatie",
+            "city": "Utrecht",
+            "year": "2025",
+            "size": "24 m²",
+            "featured": true,
+            "order": 1,
+            "nl": { "title": "Moderne keuken", "description": "Nieuwe keukenopstelling met kookeiland, composiet werkblad en volledig nieuwe leidingen." },
+            "en": { "title": "Modern kitchen", "description": "New kitchen layout with island, composite worktop and completely new piping." }
+        },
+        {
+            "id": "w3",
+            "image": "/uploads/work-hammom.jpg",
+            "serviceSlug": "badkamer",
+            "city": "Rotterdam",
+            "year": "2024",
+            "size": "9 m²",
+            "featured": true,
+            "order": 2,
+            "nl": { "title": "Badkamer met inloopdouche", "description": "Volledige badkamerrenovatie met inloopdouche, vloerverwarming en grootformaat tegels." },
+            "en": { "title": "Bathroom with walk-in shower", "description": "Full bathroom renovation with walk-in shower, underfloor heating and large-format tiles." }
+        },
+        {
+            "id": "w4",
+            "image": "/uploads/work-fasad.jpg",
+            "serviceSlug": "verbouwing",
+            "city": "Den Haag",
+            "year": "2024",
+            "size": "210 m²",
+            "featured": true,
+            "order": 3,
+            "nl": { "title": "Gevelrenovatie", "description": "Voegwerk vervangen, gevelreiniging en nieuwe kozijnen bij een monumentaal pand." },
+            "en": { "title": "Facade renovation", "description": "Repointing, facade cleaning and new window frames on a listed building." }
+        },
+        {
+            "id": "w5",
+            "image": "/uploads/work-tom.jpg",
+            "serviceSlug": "dakwerken",
+            "city": "Almere",
+            "year": "2025",
+            "size": "180 m²",
+            "featured": true,
+            "order": 4,
+            "nl": { "title": "Dakvernieuwing", "description": "Nieuw hellend dak met dakisolatie Rc 6,0 en keramische dakpannen." },
+            "en": { "title": "Roof replacement", "description": "New pitched roof with Rc 6.0 insulation and ceramic roof tiles." }
+        },
+        {
+            "id": "w6",
+            "image": "/uploads/work-interyer.jpg",
+            "serviceSlug": "stucwerk",
+            "city": "Haarlem",
+            "year": "2024",
+            "size": "96 m²",
+            "featured": true,
+            "order": 5,
+            "nl": { "title": "Strak stucwerk", "description": "Alle wanden en plafonds glad gestuukt en afgewerkt in matte muurverf." },
+            "en": { "title": "Smooth plastering", "description": "All walls and ceilings smoothly plastered and finished in matt wall paint." }
+        },
+        {
+            "id": "w7",
+            "image": "/uploads/work-hammom2.jpg",
+            "serviceSlug": "badkamer",
+            "city": "Amstelveen",
+            "year": "2024",
+            "size": "7 m²",
+            "featured": false,
+            "order": 6,
+            "nl": { "title": "Compacte badkamer", "description": "Kleine badkamer optimaal ingedeeld met hangend toilet en nis-verlichting." },
+            "en": { "title": "Compact bathroom", "description": "Small bathroom optimally laid out with wall-hung toilet and niche lighting." }
+        },
+        {
+            "id": "w8",
+            "image": "/uploads/work-fasad2.jpg",
+            "serviceSlug": "dakwerken",
+            "city": "Zaandam",
+            "year": "2023",
+            "size": "140 m²",
+            "featured": false,
+            "order": 7,
+            "nl": { "title": "Dakkapel en gevel", "description": "Prefab dakkapel geplaatst en gevel voorzien van nieuwe isolatie." },
+            "en": { "title": "Dormer and facade", "description": "Prefab dormer installed and facade fitted with new insulation." }
+        },
+        {
+            "id": "w9",
+            "image": "/uploads/work-jarayon.jpg",
+            "serviceSlug": "elektra",
+            "city": "Amsterdam",
+            "year": "2025",
+            "size": "3 groepen",
+            "featured": false,
+            "order": 8,
+            "nl": { "title": "Nieuwe groepenkast", "description": "Volledige elektra vernieuwd volgens NEN 1010 met inspectiecertificaat." },
+            "en": { "title": "New fuse box", "description": "Complete electrical renewal according to NEN 1010 with inspection certificate." }
+        }
+    ],
+    "testimonials": [
+        {
+            "id": "t1",
+            "name": "Familie de Vries",
+            "city": "Amsterdam",
+            "rating": 5,
+            "serviceSlug": "renovatie",
+            "nl": "Onze woning is binnen zeven weken volledig gerenoveerd. Duidelijke afspraken, nette werkers en precies de prijs die vooraf was afgegeven. Absolute aanrader.",
+            "en": "Our home was fully renovated within seven weeks. Clear agreements, tidy workers and exactly the price agreed upfront. Highly recommended."
+        },
+        {
+            "id": "t2",
+            "name": "Mark Jansen",
+            "city": "Utrecht",
+            "rating": 5,
+            "serviceSlug": "badkamer",
+            "nl": "De badkamer is prachtig geworden. Het tegelwerk is millimeterwerk en de planning werd exact gehaald. Communicatie was uitstekend.",
+            "en": "The bathroom turned out beautifully. The tiling is millimetre-perfect and the schedule was met exactly. Communication was excellent."
+        },
+        {
+            "id": "t3",
+            "name": "Sanne Bakker",
+            "city": "Rotterdam",
+            "rating": 5,
+            "serviceSlug": "dakwerken",
+            "nl": "Nieuw dak inclusief isolatie geplaatst. Ze hebben ons ook geholpen met de ISDE-subsidieaanvraag. Zeer professioneel team.",
+            "en": "New roof including insulation installed. They also helped us with the ISDE subsidy application. A very professional team."
+        },
+        {
+            "id": "t4",
+            "name": "Peter van Dijk",
+            "city": "Den Haag",
+            "rating": 5,
+            "serviceSlug": "verbouwing",
+            "nl": "Aanbouw van 30 m² gerealiseerd inclusief vergunning. Alles keurig geregeld, geen verrassingen achteraf.",
+            "en": "A 30 m² extension realised including the permit. Everything neatly arranged, no surprises afterwards."
+        },
+        {
+            "id": "t5",
+            "name": "Lisa Meijer",
+            "city": "Haarlem",
+            "rating": 5,
+            "serviceSlug": "stucwerk",
+            "nl": "Strak stucwerk door het hele huis. Zeer netjes gewerkt en alles bezemschoon opgeleverd.",
+            "en": "Smooth plastering throughout the house. Very tidy work and everything delivered broom-clean."
+        },
+        {
+            "id": "t6",
+            "name": "Ahmet Yildiz",
+            "city": "Almere",
+            "rating": 5,
+            "serviceSlug": "elektra",
+            "nl": "Groepenkast vervangen en laadpaal geplaatst. Snel, correct en met keurig inspectierapport.",
+            "en": "Fuse box replaced and EV charger installed. Fast, correct and with a proper inspection report."
+        }
+    ],
+    "faq": [
+        {
+            "id": "f1",
+            "nl": { "q": "Werken jullie met een vaste prijs?", "a": "Ja. Na de gratis inspectie ontvangt u een schriftelijke offerte met een vaste aanneemsom. Meerwerk wordt uitsluitend na uw schriftelijke akkoord uitgevoerd." },
+            "en": { "q": "Do you work with a fixed price?", "a": "Yes. After the free inspection you receive a written quotation with a fixed contract sum. Additional work is only carried out after your written approval." }
+        },
+        {
+            "id": "f2",
+            "nl": { "q": "Welke garantie krijg ik?", "a": "U ontvangt standaard 5 jaar garantie op afbouwwerk en 10 jaar op constructief werk en daken. De garantie wordt schriftelijk vastgelegd bij oplevering." },
+            "en": { "q": "What warranty do I get?", "a": "You receive a standard 5-year warranty on finishing work and 10 years on structural work and roofs. The warranty is confirmed in writing on delivery." }
+        },
+        {
+            "id": "f3",
+            "nl": { "q": "Regelen jullie de vergunning?", "a": "Ja. Wij verzorgen de omgevingsvergunning, constructieberekeningen en het contact met de gemeente. U hoeft alleen te tekenen." },
+            "en": { "q": "Do you arrange the permit?", "a": "Yes. We take care of the environmental permit, structural calculations and all contact with the municipality. You only need to sign." }
+        },
+        {
+            "id": "f4",
+            "nl": { "q": "Hoe snel kunnen jullie starten?", "a": "Kleine klussen starten meestal binnen 1 tot 2 weken. Voor grotere verbouwingen hanteren wij een gemiddelde startdatum van 4 tot 6 weken." },
+            "en": { "q": "How quickly can you start?", "a": "Small jobs usually start within 1 to 2 weeks. For larger renovations we typically start within 4 to 6 weeks." }
+        },
+        {
+            "id": "f5",
+            "nl": { "q": "Is 9% btw mogelijk?", "a": "Voor woningen ouder dan twee jaar geldt bij bepaalde arbeidsintensieve werkzaamheden het verlaagde btw-tarief van 9% op arbeid. Wij toetsen dit per project." },
+            "en": { "q": "Is the 9% VAT rate possible?", "a": "For homes older than two years, the reduced 9% VAT rate applies to labour for certain renovation activities. We assess this per project." }
+        },
+        {
+            "id": "f6",
+            "nl": { "q": "Zijn jullie verzekerd?", "a": "Ja. OYNUR BOUW B.V. beschikt over een CAR-verzekering en aansprakelijkheidsverzekering voor bedrijven (AVB). Het polisblad kunt u op verzoek inzien." },
+            "en": { "q": "Are you insured?", "a": "Yes. OYNUR BOUW B.V. holds a construction all-risk (CAR) insurance and business liability insurance (AVB). The policy is available on request." }
+        }
+    ],
+    "leads": []
+}
